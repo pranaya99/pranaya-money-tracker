@@ -23,10 +23,6 @@ cd money-tracker
 docker compose up --build
 ```
 
-**URLs:**
--  App: http://localhost:3000
--  Dashboard: http://localhost:3000/tracker  
--  API: http://localhost:8080
 
 
 ##  Architecture
